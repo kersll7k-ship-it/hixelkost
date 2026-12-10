@@ -1,0 +1,5 @@
+name: HixelPlugin
+version: 1.0
+main: me.hixel.plugin.Main
+api-version: '1.21.11'
+author: Hixel
